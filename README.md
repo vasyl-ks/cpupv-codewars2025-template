@@ -1,0 +1,1 @@
+# cpupv-codewars2025-template
